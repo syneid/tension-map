@@ -1,0 +1,54 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, sans-serif; }
+
+.detail-panel {
+  flex: 0 1 auto;
+  max-height: min(48vh, 100%);
+  min-height: 0;
+  overflow-y: auto;
+  padding: 16px 20px;
+  border-top: 2px solid #BA7517;
+  background: #fff;
+}
+
+.tension-poles {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.tension-pole {
+  padding: 10px 12px;
+  background: #F5F3EF;
+  border-radius: 6px;
+  font-size: 13px;
+  line-height: 1.5;
+  border: 1px solid #DDD9D2;
+  min-width: 0;
+}
+
+.tension-poles-arrow {
+  align-self: center;
+  color: #BA7517;
+  font-size: 18px;
+  line-height: 1;
+  padding: 2px 0;
+}
+
+@media (min-width: 520px) {
+  .tension-poles {
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .tension-pole {
+    flex: 1 1 0;
+  }
+
+  .tension-poles-arrow {
+    align-self: center;
+    flex: 0 0 auto;
+    padding: 0 6px;
+  }
+}
