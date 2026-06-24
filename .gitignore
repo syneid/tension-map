@@ -5,3 +5,4 @@ deepseek_api.key
 *:Zone.Identifier
 node_modules/
 .next/
+.vercel

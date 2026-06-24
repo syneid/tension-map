@@ -8,7 +8,7 @@ Tension Map turns argumentative text into an interactive force-directed graph: c
 
 ## Try it
 
-- **Live demo:** [tension-map.vercel.app](https://tension-map.vercel.app) *(after deploy)*
+- **Live demo:** [tension-map-eta.vercel.app](https://tension-map-eta.vercel.app)
 - **No API key needed for examples** — the three built-in scenarios use pre-computed graphs.
 
 ## How it works
